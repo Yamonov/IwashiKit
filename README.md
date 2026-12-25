@@ -2,9 +2,9 @@
 
 IllustratorのJSXから分版プレビューの表示を切り替えたり、選択したオブジェクトの色を高速にGCR変換したりできる無料のプラグインです。Illustrator 2024以降、macOS 14以降（Appleシリコン・Intel）とWindows x64に対応しています。
 
-> **Adobe Exchangeで現在配布しているのは、1.0.3より前のバージョンです。** 1.0.3をお使いになる場合は、GitHubからZXPをダウンロードしてください。
+> **Adobe Exchangeで現在配布しているのは、1.0.4より前のバージョンです。** 1.0.4をお使いになる場合は、GitHubからZXPをダウンロードしてください。
 
-[**IwashiKit 1.0.3 をダウンロード（ZXP）**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.3/IwashiKit-1.0.3.zxp) ・ [紹介ページと画面例](https://iwashi.org/app/others/ja/index.html#iwashikit) ・ [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
+[**IwashiKit 1.0.4 をダウンロード（ZXP）**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.4/IwashiKit-1.0.4.zxp) ・ [紹介ページと画面例](https://iwashi.org/app/others/ja/index.html#iwashikit) ・ [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
 
 ## GitHubからダウンロードしたZXPのインストール
 
@@ -13,14 +13,14 @@ IllustratorのJSXから分版プレビューの表示を切り替えたり、選
 3. Illustratorの `Plug-ins` フォルダー内に `IwashiKit.aip` が残っていないことを確認します。以前手動で入れたものが残っている場合は、`Plug-ins` フォルダーの外へ移動してください。
    - macOSの例　`/Applications/Adobe Illustrator 2027/Plug-ins/extensions/`
    - Windowsの例　`C:\Program Files\Adobe\Adobe Illustrator 2027\Plug-ins\Extensions\`
-4. macOSでは、ダウンロードした `IwashiKit-1.0.3.zxp` をZXP/UXP Installerのウィンドウにドラッグ＆ドロップします。WindowsではZXPファイルをダブルクリックします。画面の案内に従ってインストールしてください。
-5. Illustratorを起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」を開き、「概要」に **Version 1.0.3** と表示されることを確認します。
+4. macOSでは、ダウンロードした `IwashiKit-1.0.4.zxp` をZXP/UXP Installerのウィンドウにドラッグ＆ドロップします。WindowsではZXPファイルをダブルクリックします。画面の案内に従ってインストールしてください。
+5. Illustratorを起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」を開き、「概要」に **Version 1.0.4** と表示されることを確認します。
 
 ## 対応スクリプト
 
 JSXは別途ダウンロードしてください。
 
-- [GCRコンバータ](https://iwashi.org/app/scripts/ja/index.html#script-cmykto100gcrconverter-ai-jsx)は、色の見え方をできるだけ保ちながら、印刷時に色が安定しやすいCMYK値に変換します。JSX 3.1.4とIwashiKit 1.0.3の組み合わせで、プリセットや選択の復元を利用できます。
+- [GCRコンバータ](https://iwashi.org/app/scripts/ja/index.html#script-cmykto100gcrconverter-ai-jsx)は、色の見え方をできるだけ保ちながら、印刷時に色が安定しやすいCMYK値に変換します。JSX 3.1.5とIwashiKit 1.0.4の組み合わせで、プリセットや選択の復元を利用できます。
 - [ToggleBlackPlate.jsx](https://iwashi.org/app/scripts/ja/index.html#script-toggleblackplate-jsx)は、分版プレビューのK版の表示・非表示を切り替えます。
 
 ---
@@ -29,9 +29,9 @@ JSXは別途ダウンロードしてください。
 
 IwashiKit is a free plug-in that lets JSX scripts control Separations Preview and perform fast GCR conversions on selected artwork. It supports Illustrator 2024 or later on macOS 14 or later (Apple silicon and Intel) and Windows x64.
 
-> **The version on Adobe Exchange is currently older than 1.0.3.** For version 1.0.3, download the ZXP from GitHub.
+> **The version on Adobe Exchange is currently older than 1.0.4.** For version 1.0.4, download the ZXP from GitHub.
 
-[**Download IwashiKit 1.0.3 (ZXP)**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.3/IwashiKit-1.0.3.zxp) · [Overview and screenshots](https://iwashi.org/app/others/en/index.html#iwashikit) · [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
+[**Download IwashiKit 1.0.4 (ZXP)**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.4/IwashiKit-1.0.4.zxp) · [Overview and screenshots](https://iwashi.org/app/others/en/index.html#iwashikit) · [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
 
 ### Install the ZXP from GitHub
 
@@ -40,12 +40,12 @@ IwashiKit is a free plug-in that lets JSX scripts control Separations Preview an
 3. Check that no `IwashiKit.aip` remains in Illustrator’s `Plug-ins` folder. If you previously installed a copy manually, move it outside the `Plug-ins` folder.
    - macOS example — `/Applications/Adobe Illustrator 2027/Plug-ins/extensions/`
    - Windows example — `C:\Program Files\Adobe\Adobe Illustrator 2027\Plug-ins\Extensions\`
-4. On macOS, drag `IwashiKit-1.0.3.zxp` onto the ZXP/UXP Installer window. On Windows, double-click the ZXP file. Follow the installer prompts.
-5. Start Illustrator and choose **Window → Extensions → IwashiKit**. Check that the overview shows **Version 1.0.3**.
+4. On macOS, drag `IwashiKit-1.0.4.zxp` onto the ZXP/UXP Installer window. On Windows, double-click the ZXP file. Follow the installer prompts.
+5. Start Illustrator and choose **Window → Extensions → IwashiKit**. Check that the overview shows **Version 1.0.4**.
 
 ### Compatible scripts
 
 Download the JSX scripts separately.
 
-- [GCR Converter](https://iwashi.org/app/scripts/en/index.html#script-cmykto100gcrconverter-ai-jsx) adjusts CMYK values for more consistent printing while keeping colors close to their original appearance. Use JSX 3.1.4 with IwashiKit 1.0.3 for presets and selection restoration.
+- [GCR Converter](https://iwashi.org/app/scripts/en/index.html#script-cmykto100gcrconverter-ai-jsx) adjusts CMYK values for more consistent printing while keeping colors close to their original appearance. Use JSX 3.1.5 with IwashiKit 1.0.4 for presets and selection restoration.
 - [ToggleBlackPlate.jsx](https://iwashi.org/app/scripts/en/index.html#script-toggleblackplate-jsx) toggles the black plate in Separations Preview.
