@@ -1,29 +1,31 @@
-# IwashiKit 1.0.5 — Illustrator AIP / JSX API
+# IwashiKit 2.0.0 — Illustrator AIP / JSX API
 
-[English](#english) · [インストール方法](README.md) · [macOS・Windows 共通 ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.5/IwashiKit-1.0.5.zxp)
+[English](#english) · [インストール方法](README.md) · [macOS・Windows 共通 ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/IwashiKit-2.0.0.zxp)
 
 ## 利用できるプラグイン
 
-Illustrator 2024以降に対応しています。ZXPには次の2種類のネイティブプラグインと、共通のCEPパネルが含まれます。
+Illustrator 2024以降に対応しています。ZXPには次の2種類のネイティブプラグインと、設定用のIwashiKitパネルとIllustrator 2027用のIwashi Linksパネルが含まれます。
 
 | 環境 | ZXP内のファイル |
 |---|---|
 | macOS 14以降、Appleシリコン・Intel | `mac/IwashiKit.aip` |
 | Windows x64 | `win/IwashiKit.aip` |
 
-ZXPをインストールしてIllustratorを再起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」の「概要」で、読み込まれた版を確認します。
+ZXPをインストールしてIllustratorを再起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」の「一般」で、読み込まれた版を確認します。Illustrator 2027では「ウィンドウ」→「Iwashi Links」でリンクパネルを開けます。
 
-[別配布のGCRコンバータ](https://github.com/Yamonov/Iwashiya_Scripts/blob/main/Illustrator/CMYKto100GCRConverter_ai.jsx) 3.1.6では、RGB文書をCMYKに変換する前にプロファイルを確認できます。1.0.5ではレンダリングインテントと黒点補正も表示します。対応する旧版ではプロファイルだけを表示します。プラグインがない場合はCMYK文書で実行してください。
+[SampleJSX.zip](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/SampleJSX.zip) 内のGCRコンバータ 3.1.8では、RGB文書をCMYKに変換する前にプロファイルを確認できます。IwashiKit 1.0.5以降ではレンダリングインテントと黒点補正も表示します。対応する旧版ではプロファイルだけを表示します。プラグインがない場合はCMYK文書で実行してください。
 
 **変換の範囲**　RGBからCMYKへの変換は文書全体に適用されます。次のオプション画面でキャンセルしても、CMYKへの変換は残ります。GCR処理の対象は選択したオブジェクトです。
 
 ## JSXから利用する
 
-パネルの「GCR結果を取得」などで「共通ファイルを使う例を表示」をオンにして `IwashiKit.jsxinc` を保存し、呼び出すJSXと同じフォルダに置きます。別配布のGCRコンバータには、このファイルは不要です。
+パネルの「GCR結果を取得」などで「共通ファイルを使う例を表示」をオンにして `IwashiKit.jsxinc` を保存し、呼び出すJSXと同じフォルダに置きます。サンプルのGCRコンバータには、このファイルは不要です。
 
 | 関数 | 用途 |
 |---|---|
 | `IwashiKit.isAvailable()` / `IwashiKit.info()` | 応答の有無を確認。版は `info().version` で取得 |
+| `IwashiKit.Links.list().items` | 現在の文書の配置とリンク情報を取得 |
+| `IwashiKit.Images.inspect(file)` | 配置せずに画像ファイルの情報を取得 |
 | `IwashiKit.Separations.list()` | CMYK文書の分版一覧を取得。必要に応じてオーバープリントプレビューに切り替わります |
 | `IwashiKit.Separations.toggle("K")` | K版の表示を切り替え。複数の版は配列で、特色は一覧の `id` で指定 |
 | `IwashiKit.GCR.convert(space, values, options)` | 1色のGCR変換結果をCMYKの配列で取得。文書の変更なし |
@@ -70,15 +72,16 @@ try {
 
 ## English
 
-[Installation](README.md#iwashikit-for-illustrator) · [Download the ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.5/IwashiKit-1.0.5.zxp)
+[Installation](README.md#installation) · [Download the ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/IwashiKit-2.0.0.zxp)
 
-The ZXP includes native plug-ins for macOS 14 or later (Apple silicon and Intel) and Windows x64, plus a CEP panel. Use Illustrator 2024 or later. Restart Illustrator and check the loaded version under **Window → Extensions → IwashiKit → Overview**.
+The ZXP includes native plug-ins for macOS 14 or later (Apple silicon and Intel) and Windows x64, the IwashiKit settings panel and the Iwashi Links panel for Illustrator 2027. Use Illustrator 2024 or later. Restart Illustrator and check the loaded version under **Window → Extensions → IwashiKit → General**. In Illustrator 2027, choose **Window → Iwashi Links** to open the links panel.
 
-The separately distributed [GCR Converter 3.1.6](https://github.com/Yamonov/Iwashiya_Scripts/blob/main/Illustrator/CMYKto100GCRConverter_ai.jsx) shows the source and destination profiles before RGB conversion. IwashiKit 1.0.5 also supplies the rendering intent and black point compensation setting. Without the plug-in, start with a CMYK document. Converting to CMYK affects the entire document and remains in effect if you cancel the subsequent GCR options dialog. GCR applies to the selection.
+GCR Converter 3.1.8 in [SampleJSX.zip](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/SampleJSX.zip) shows the source and destination profiles before RGB conversion. Since version 1.0.5, IwashiKit has also supplied the rendering intent and black point compensation setting. Without the plug-in, start with a CMYK document. Converting to CMYK affects the entire document and remains in effect if you cancel the subsequent GCR options dialog. GCR applies to the selection.
 
 To use the first example above, save `IwashiKit.jsxinc` from the panel next to your JSX file. The standalone converter does not need this include file.
 
 - **Availability** — `IwashiKit.isAvailable()` checks the plug-in. `IwashiKit.info().version` returns its version. Under `IwashiKit.GCR`, use `isAvailable()`, `supportsOutputOptions()`, `supportsRGBBlack()` and `supportsBoostSettings()` to check capabilities.
+- **Links and images** — `IwashiKit.Links.list().items` returns the placements in the active document. Use `IwashiKit.Images.inspect(file)` to inspect an image without placing it.
 - **Separations** — `IwashiKit.Separations.list()` lists plates in a CMYK document and can enable Overprint Preview. Call `toggle("K")` on the same object to toggle black, or pass an array of process codes or plate IDs.
 - **Numeric conversion** — `IwashiKit.GCR.convert("RGB", [65, 80, 99])` returns CMYK percentages. `convertBatch()` returns `colors`, `cmykProfile` and `rgbProfile` (null without RGB input). Both work without an open document. A matching document profile takes precedence over the working space.
 - **Artwork** — `IwashiKit.GCR.listSwatches()` returns candidates for exclusion. `IwashiKit.GCR.apply()` edits the selection in a CMYK document. It does not change the document color mode.

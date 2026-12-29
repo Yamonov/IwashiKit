@@ -1,55 +1,88 @@
 # IwashiKit
 
-IllustratorのJSXから分版プレビューの表示を切り替えたり、選択したオブジェクトの色を高速にGCR変換したりできる無料のプラグインです。Illustrator 2024以降、macOS 14以降（Appleシリコン・Intel）とWindows x64に対応しています。
+![IwashiKit icon](images/iwashikit.png)
 
-> **Adobe Exchangeで現在配布しているのは、1.0.5より前のバージョンです。** 1.0.5をお使いになる場合は、GitHubからZXPをダウンロードしてください。
+IwashiKit brings several Adobe Illustrator plug-ins together in one package for macOS and Windows. Version 2.0 combines the tools previously available on Adobe Exchange with a new links panel and a built-in update checker.
 
-[**IwashiKit 1.0.5 をダウンロード（ZXP）**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.5/IwashiKit-1.0.5.zxp) ・ [紹介ページと画面例](https://iwashi.org/app/others/ja/index.html#iwashikit) ・ [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
+Use IwashiKit to manage linked files much as you would in InDesign, speed up gray component replacement (GCR), and control typography and preview settings. The plug-in stays in the background as you work. Its [JSX API](API.md) also gives your scripts access to the same color calculations and link information.
 
-[対応環境・利用できるAIPとJSX API・使用例](API.md)
+- **Compatibility** — Illustrator 2024 or later on macOS 14 or later (Apple silicon or Intel) or Windows x64. The Iwashi Links panel requires Illustrator 2027.
+- **Languages** — The IwashiKit and Iwashi Links panels use Japanese or English to match Illustrator’s interface language.
 
-## GitHubからダウンロードしたZXPのインストール
+## Installation
 
-1. [aescriptsのZXP/UXP Installer](https://aescripts.com/learn/post/zxp-installer)をダウンロードしてインストールします。
-2. Illustratorを終了します。Adobe ExchangeからIwashiKitをインストールしている場合は、Creative Cloudデスクトップアプリの「プラグインを管理」でIwashiKitの「…」を開き、[「アンインストール」](https://helpx.adobe.com/jp/creative-cloud/apps/integration-with-other-apps/manage-plugins/uninstall-plugins-extensions-with-creative-cloud-desktop-app.html)を選びます。
-3. Illustratorの `Plug-ins` フォルダー内に `IwashiKit.aip` が残っていないことを確認します。以前手動で入れたものが残っている場合は、`Plug-ins` フォルダーの外へ移動してください。
-   - macOSの例　`/Applications/Adobe Illustrator 2027/Plug-ins/extensions/`
-   - Windowsの例　`C:\Program Files\Adobe\Adobe Illustrator 2027\Plug-ins\Extensions\`
-4. macOSでは、ダウンロードした `IwashiKit-1.0.5.zxp` をZXP/UXP Installerのウィンドウにドラッグ＆ドロップします。WindowsではZXPファイルをダブルクリックします。画面の案内に従ってインストールしてください。
-5. Illustratorを起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」を開き、「概要」に **Version 1.0.5** と表示されることを確認します。
+Quit Illustrator before installing.
 
-## 対応スクリプト
+> [!IMPORTANT]
+> The versions distributed through Adobe Exchange have been discontinued. If you installed **IwashiKit**, **Autopalt**, **TrimViewGuide**, or **ColorPanelMode** from Adobe Exchange, uninstall those versions in the Creative Cloud desktop app before continuing.
 
-JSXは別途ダウンロードしてください。
+1. Download the `.zxp` file from the [latest IwashiKit release](https://github.com/Yamonov/IwashiKit/releases/latest). The same file works on macOS and Windows.
+2. Download and install [ZXP/UXP Installer from aescripts](https://aescripts.com/learn/post/zxp-installer).
+3. Open the installer and drag the `.zxp` file into its window. Follow the prompts to finish installing.
 
-- [GCRコンバータ](https://iwashi.org/app/scripts/ja/index.html#script-cmykto100gcrconverter-ai-jsx)は、色の見え方をできるだけ保ちながら、印刷時に色が安定しやすいCMYK値に変換します。JSX 3.1.6とIwashiKit 1.0.5の組み合わせで、RGB文書をCMYKに変換する前に、プロファイル、レンダリングインテント、黒点補正を確認できます。
-- [ToggleBlackPlate.jsx](https://iwashi.org/app/scripts/ja/index.html#script-toggleblackplate-jsx)は、分版プレビューのK版の表示・非表示を切り替えます。
+Start Illustrator and choose **Window > Extensions > IwashiKit**. The **General** tab shows the installed version.
 
----
+The [sample scripts](https://github.com/Yamonov/IwashiKit/releases/latest/download/SampleJSX.zip) are a separate download. Unzip the archive, then choose **File > Scripts > Other Script…** in Illustrator and select a script from the `SampleJSX` folder.
 
-## IwashiKit for Illustrator
+## Features
 
-IwashiKit is a free plug-in that lets JSX scripts control Separations Preview and perform fast GCR conversions on selected artwork. It supports Illustrator 2024 or later on macOS 14 or later (Apple silicon and Intel) and Windows x64.
+Open **Window > Extensions > IwashiKit** to turn Iwashi Links, TrimViewGuide, Auto palt, and ColorPanelMode on or off individually. All four are enabled by default on supported versions of Illustrator. Turning a feature off stops its automatic actions.
 
-> **The version on Adobe Exchange is currently older than 1.0.5.** For version 1.0.5, download the ZXP from GitHub.
+To check for a new version, click **Check for IwashiKit updates** on the **General** tab or choose the same command from the Iwashi Links panel menu. You decide when to download and install an update.
 
-[**Download IwashiKit 1.0.5 (ZXP)**](https://github.com/Yamonov/IwashiKit/releases/download/v1.0.5/IwashiKit-1.0.5.zxp) · [Overview and screenshots](https://iwashi.org/app/others/en/index.html#iwashikit) · [Adobe Exchange](https://exchange.adobe.com/apps/cc/206298?pluginId=206298)
+![The General tab with the installed version and the update button](images/iwashikit-general.png)
 
-[Supported platforms, plug-ins and JSX API examples](API.md#english)
+*This screenshot shows version 1.0.6. After installing IwashiKit 2.0, the General tab should show Version 2.0.0.*
 
-### Install the ZXP from GitHub
+### Iwashi Links
 
-1. Download and install [ZXP/UXP Installer from aescripts](https://aescripts.com/learn/post/zxp-installer).
-2. Quit Illustrator. If you installed IwashiKit from Adobe Exchange, open **Manage plugins** in the Creative Cloud desktop app, select **…** next to IwashiKit and choose **Uninstall**.
-3. Check that no `IwashiKit.aip` remains in Illustrator’s `Plug-ins` folder. If you previously installed a copy manually, move it outside the `Plug-ins` folder.
-   - macOS example — `/Applications/Adobe Illustrator 2027/Plug-ins/extensions/`
-   - Windows example — `C:\Program Files\Adobe\Adobe Illustrator 2027\Plug-ins\Extensions\`
-4. On macOS, drag `IwashiKit-1.0.5.zxp` onto the ZXP/UXP Installer window. On Windows, double-click the ZXP file. Follow the installer prompts.
-5. Start Illustrator and choose **Window → Extensions → IwashiKit**. Check that the overview shows **Version 1.0.5**.
+In Illustrator 2027, choose **Window > Iwashi Links** to open an InDesign-style links panel. It lists every linked file and can group multiple placements of the same file under one expandable row.
 
-### Compatible scripts
+![Iwashi Links expanded across the screen and at its minimum width](images/iwashi-links.png)
 
-Download the JSX scripts separately.
+Use the panel menu to relink files to a folder or replace them with files that have the same base name and a different extension. You can also choose which installed version of Photoshop or Illustrator opens a file, reveal it in Finder or File Explorer, or open it in Adobe Bridge.
 
-- [GCR Converter](https://iwashi.org/app/scripts/en/index.html#script-cmykto100gcrconverter-ai-jsx) adjusts CMYK values for more consistent printing while keeping colors close to their original appearance. With JSX 3.1.6 and IwashiKit 1.0.5, you can check the profiles, rendering intent and black point compensation before converting an RGB document to CMYK.
-- [ToggleBlackPlate.jsx](https://iwashi.org/app/scripts/en/index.html#script-toggleblackplate-jsx) toggles the black plate in Separations Preview.
+Collapse the panel to an icon, keep it as narrow as Illustrator’s built-in Links panel, or use the expand button for a wider view. If you have a second display, try keeping the panel hidden until you need it, then expanding it to fill that display.
+
+Because Iwashi Links appears in the **Window** menu, you can assign it a shortcut in **Edit > Keyboard Shortcuts**. For a key combination Illustrator won’t accept, run `OpenIwashiLinksPanel.jsx` through Scripta! to show or hide the panel. The script calls this command.
+
+```js
+app.executeMenuCommand("IwashiKit Links Panel");
+```
+
+### GCR conversion
+
+The `CMYKto100GCRConverter_ai.jsx` script adjusts the CMYK values of selected artwork to make colors more stable on press. IwashiKit’s native library improves the precision of the calculations and can make them hundreds of times faster than the JSX implementation alone.
+
+The script opens a compact dialog where you can choose a preset or reuse your previous settings. Click **Show details** to edit the conversion options.
+
+![Compact and expanded views of the GCR conversion options](images/gcr-options.jpg)
+
+#### What is 100% GCR?
+
+CMYK printing uses cyan, magenta, yellow, and black. When a color uses all three chromatic inks, a change in their balance on press can shift both its saturation and its hue.
+
+Gray component replacement substitutes black ink for the neutral component shared by cyan, magenta, and yellow. With 100% GCR, a color can often be reproduced with black and just one or two of the other inks. The aim is to preserve the original appearance while making the printed color less sensitive to changes in ink balance.
+
+### TrimViewGuide
+
+Illustrator normally hides guides when you choose **View > Trim View**. TrimViewGuide adds two commands to the **View** menu.
+
+- **Preserve Guides in Trim View** keeps guides visible in Trim View.
+- **OP Preview in Trim View** turns on Overprint Preview in Trim View. This option is available in CMYK documents when guide preservation is on.
+
+For an InDesign-like shortcut, assign **W** to Trim View in Illustrator’s Keyboard Shortcuts dialog. On Windows, use a modifier such as **Ctrl** with the key.
+
+### Auto palt
+
+![Autopalt panel with the automatic switch, Proportional Metrics checkbox, and OpenType shortcut](images/auto-palt.png)
+
+With kerning set to **Metrics**, manually adjusting one pair of characters can shift other characters unexpectedly. For fonts that support it, enabling **Proportional Metrics** (`palt`) in the OpenType panel helps keep those adjustments predictable.
+
+Auto palt turns Proportional Metrics on when you choose Metrics and off when you choose another kerning setting. Choose **Window > Autopalt** to open the panel. Click **A** to turn automatic switching off or back on. Click **→** to open the OpenType panel.
+
+### ColorPanelMode
+
+Illustrator can leave the Color panel set to RGB sliders even when you open a CMYK document. Switching back each time means choosing a mode from the panel menu or Shift-clicking the color spectrum.
+
+ColorPanelMode lets you choose a slider mode for CMYK documents and another for RGB documents. It applies your choice when you create, open, or switch documents, or change the document color mode. You can still switch sliders manually as you work. The artwork’s colors stay unchanged.
