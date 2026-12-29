@@ -4,14 +4,14 @@
 
 ## 利用できるプラグイン
 
-Illustrator 2024以降に対応しています。ZXPには次の2種類のネイティブプラグインと、設定用のIwashiKitパネルとIllustrator 2027用のIwashi Linksパネルが含まれます。
+Illustrator 2024以降に対応しています。ZXPには次の2種類のネイティブプラグインと、設定用のIwashiKitパネルとIwashi Linksパネルが含まれます。
 
 | 環境 | ZXP内のファイル |
 |---|---|
 | macOS 14以降、Appleシリコン・Intel | `mac/IwashiKit.aip` |
 | Windows x64 | `win/IwashiKit.aip` |
 
-ZXPをインストールしてIllustratorを再起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」の「一般」で、読み込まれた版を確認します。Illustrator 2027では「ウィンドウ」→「Iwashi Links」でリンクパネルを開けます。
+ZXPをインストールしてIllustratorを再起動し、「ウィンドウ」→「エクステンション」→「IwashiKit」の「一般」で、読み込まれた版を確認します。「ウィンドウ」→「Iwashi Links」でリンクパネルを開けます。
 
 [SampleJSX.zip](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/SampleJSX.zip) 内のGCRコンバータ 3.1.8では、RGB文書をCMYKに変換する前にプロファイルを確認できます。IwashiKit 1.0.5以降ではレンダリングインテントと黒点補正も表示します。対応する旧版ではプロファイルだけを表示します。プラグインがない場合はCMYK文書で実行してください。
 
@@ -74,7 +74,7 @@ try {
 
 [Installation](README.md#installation) · [Download the ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/IwashiKit-2.0.0.zxp)
 
-The ZXP includes native plug-ins for macOS 14 or later (Apple silicon and Intel) and Windows x64, the IwashiKit settings panel and the Iwashi Links panel for Illustrator 2027. Use Illustrator 2024 or later. Restart Illustrator and check the loaded version under **Window → Extensions → IwashiKit → General**. In Illustrator 2027, choose **Window → Iwashi Links** to open the links panel.
+The ZXP includes native plug-ins for macOS 14 or later (Apple silicon and Intel) and Windows x64, the IwashiKit settings panel and the Iwashi Links panel. Both panels support Illustrator 2024 or later. Restart Illustrator and check the loaded version under **Window → Extensions → IwashiKit → General**. Choose **Window → Iwashi Links** to open the links panel.
 
 GCR Converter 3.1.8 in [SampleJSX.zip](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/SampleJSX.zip) shows the source and destination profiles before RGB conversion. Since version 1.0.5, IwashiKit has also supplied the rendering intent and black point compensation setting. Without the plug-in, start with a CMYK document. Converting to CMYK affects the entire document and remains in effect if you cancel the subsequent GCR options dialog. GCR applies to the selection.
 

@@ -6,12 +6,15 @@ IwashiKit brings several Adobe Illustrator plug-ins together in one package for 
 
 Use IwashiKit to manage linked files much as you would in InDesign, speed up gray component replacement (GCR), and control typography and preview settings. The plug-in stays in the background as you work. Its [JSX API](API.md) also gives your scripts access to the same color calculations and link information.
 
-- **Compatibility** — Illustrator 2024 or later on macOS 14 or later (Apple silicon or Intel) or Windows x64. The Iwashi Links panel requires Illustrator 2027.
+- **Compatibility** — IwashiKit and Iwashi Links support Illustrator 2024 or later on macOS 14 or later (Apple silicon or Intel) or Windows x64.
 - **Languages** — The IwashiKit and Iwashi Links panels use Japanese or English to match Illustrator’s interface language.
 
 ## Installation
 
 Quit Illustrator before installing.
+
+> [!NOTE]
+> If you installed the original 2.0.0 package and **Window > Iwashi Links** is missing in Illustrator 2024–2026, [download the revised ZXP](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.0/IwashiKit-2.0.0.zxp) and reinstall it. The version number is unchanged, so the update checker won’t prompt you.
 
 > [!IMPORTANT]
 > The versions distributed through Adobe Exchange have been discontinued. If you installed **IwashiKit**, **Autopalt**, **TrimViewGuide**, or **ColorPanelMode** from Adobe Exchange, uninstall those versions in the Creative Cloud desktop app before continuing.
@@ -36,7 +39,7 @@ To check for a new version, click **Check for IwashiKit updates** on the **Gener
 
 ### Iwashi Links
 
-In Illustrator 2027, choose **Window > Iwashi Links** to open an InDesign-style links panel. It lists every linked file and can group multiple placements of the same file under one expandable row.
+Choose **Window > Iwashi Links** to open an InDesign-style links panel. It lists every linked file and can group multiple placements of the same file under one expandable row.
 
 ![Iwashi Links expanded across the screen and at its minimum width](images/iwashi-links.png)
 
