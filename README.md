@@ -14,7 +14,7 @@ Use IwashiKit to manage linked files much as you would in InDesign, speed up gra
 Quit Illustrator before installing.
 
 > [!NOTE]
-> If you installed the original 2.0.0 package and **Window > Iwashi Links** is missing in Illustrator 2024–2026, [download IwashiKit 2.0.3](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.3/IwashiKit-2.0.3.zxp) and install it.
+> If you installed the original 2.0.0 package and **Window > Iwashi Links** is missing in Illustrator 2024–2026, [download IwashiKit 2.0.4](https://github.com/Yamonov/IwashiKit/releases/download/v2.0.4/IwashiKit-2.0.4.zxp) and install it.
 
 > [!IMPORTANT]
 > The versions distributed through Adobe Exchange have been discontinued. If you installed **IwashiKit**, **Autopalt**, **TrimViewGuide**, or **ColorPanelMode** from Adobe Exchange, uninstall those versions in the Creative Cloud desktop app before continuing.
@@ -35,7 +35,7 @@ To check for a new version, click **Check for IwashiKit updates** on the **Gener
 
 ![The General tab with the installed version and the update button](images/iwashikit-general.png)
 
-*This screenshot shows version 1.0.6. After installing IwashiKit 2.0.3, the General tab should show Version 2.0.3.*
+*This screenshot shows version 1.0.6. After installing IwashiKit 2.0.4, the General tab should show Version 2.0.4.*
 
 ### Iwashi Links
 
